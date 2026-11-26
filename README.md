@@ -12,14 +12,14 @@ A simple Python expense tracker — college mini-project.
 - Data persists in `expenses.json`
 
 ## How to run
-```
+```bash
 python expense_tracker.py
 ```
 
 Requires Python 3.6+. Uses only the standard library (`json`, `csv`, `datetime`, `os`).
 
 ## Sample session
-```
+```text
 ========== EXPENSE TRACKER ==========
 1. Add expense
 2. View all expenses
